@@ -69,15 +69,15 @@ class Account:
         user_agent="Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/116.0.0.0 Safari/537.36",
         device="",
         device_model="",
-        CheckIn=False,
+        CheckIn=ture,
         BrowseUserPage=False,
-        BrowsePost=False,
+        BrowsePost=ture,
         BrowseVideoPost=False,
         ThumbUp=False,
         BrowseSpecialPage=False,
         BoardFollow=False,
-        CarrotPull=False,
-        WxSign=False,
+        CarrotPull=ture,
+        WxSign=ture,
     ):
         self.uid = uid
         """账户ID 非账户用户名或手机号"""
